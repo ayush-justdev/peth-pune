@@ -1,0 +1,574 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --peth-canvas: #FFFDF9;
+    --peth-surface: #FFFFFF;
+    --peth-saffron-tint: #FFF4EB;
+    --peth-border: #F1E6DA;
+    --peth-bhagwa: #FF6B00;
+    --peth-bhagwa-deep: #E85D04;
+    --peth-bhagwa-bevel: #C2410C;
+    --peth-kesari-text: #9A3412;
+    --peth-ink: #1A1412;
+    --peth-slate: #574C46;
+  }
+
+  html {
+    font-family: 'Anek Latin', system-ui, -apple-system, sans-serif;
+    background-color: var(--peth-canvas);
+    color: var(--peth-ink);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: 'Anek Latin', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  .font-ui {
+    font-family: 'Anek Latin', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-wordmark {
+    font-family: 'Yatra One', serif;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    text-wrap: balance;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Anek Latin', system-ui, -apple-system, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-then {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-weight: 400;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Exact Multilingual Typography Bindings via data-lang="mr" | "hi" | "en" */
+[data-lang="mr"],
+[data-lang="mr"] body,
+[data-lang="mr"] .font-ui,
+[data-lang="mr"] h1,
+[data-lang="mr"] h2,
+[data-lang="mr"] h3,
+[data-lang="mr"] .font-display,
+[data-lang="hi"],
+[data-lang="hi"] body,
+[data-lang="hi"] .font-ui,
+[data-lang="hi"] h1,
+[data-lang="hi"] h2,
+[data-lang="hi"] h3,
+[data-lang="hi"] .font-display {
+  font-family: 'Anek Devanagari', sans-serif;
+}
+
+/* Preserve Yatra One wordmark & station titles across all 3 languages */
+[data-lang="mr"] .font-wordmark,
+[data-lang="hi"] .font-wordmark,
+[data-lang="en"] .font-wordmark {
+  font-family: 'Yatra One', serif;
+  font-weight: 400;
+}
+
+/* Heritage "Then" Paper Card serif per language */
+[data-lang="mr"] .font-then {
+  font-family: 'Tiro Devanagari Marathi', serif;
+  font-weight: 400;
+}
+
+[data-lang="hi"] .font-then {
+  font-family: 'Tiro Devanagari Hindi', serif;
+  font-weight: 400;
+}
+
+[data-lang="en"] .font-then {
+  font-family: 'Source Serif 4', Georgia, serif;
+}
+
+/* Devanagari-safe generous line-height & anti-clipping for Hindi & Marathi matras */
+[data-lang="hi"] h1,
+[data-lang="hi"] h2,
+[data-lang="hi"] h3,
+[data-lang="hi"] button,
+[data-lang="hi"] span,
+[data-lang="hi"] p,
+[data-lang="mr"] h1,
+[data-lang="mr"] h2,
+[data-lang="mr"] h3,
+[data-lang="mr"] button,
+[data-lang="mr"] span,
+[data-lang="mr"] p {
+  line-height: 1.55;
+}
+
+/* Traditional Maharashtrian / Puneri Paithani Border Frame Trim */
+.puneri-frame-shell {
+  background: linear-gradient(145deg, #FFFDF9 0%, #FFF4E6 50%, #FDE7D0 100%);
+  border: 2px solid #FF6B00;
+  box-shadow:
+    inset 0 0 0 2px #FFFDF9,
+    inset 0 0 0 3.5px #E8A317,
+    0 14px 30px -10px rgba(154, 52, 18, 0.24),
+    0 4px 0 -1px rgba(217, 119, 6, 0.45);
+}
+
+.puneri-paper-then {
+  background: linear-gradient(180deg, #FDF8EE 0%, #F8EEDB 100%);
+  border: 1px solid #E5CFAF;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -1px 0 rgba(180, 130, 70, 0.14);
+}
+
+/* Paithani-inspired thin geometric top border */
+.paithani-top-border {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #FF6B00 0px,
+    #FF6B00 18px,
+    #F59E0B 18px,
+    #F59E0B 24px,
+    #E91E63 24px,
+    #E91E63 32px,
+    #FFF4EB 32px,
+    #FFF4EB 36px
+  );
+}
+
+/* ============================================================================
+   TACTILE 3D PUNERI DESIGN SYSTEM
+   ============================================================================ */
+
+/* 3D Elevated Alabaster Card with specular top rim & multi-layer ambient shadow */
+.card-3d {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF9 100%);
+  border: 1px solid #EFE0D1;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 2px 4px rgba(26, 20, 18, 0.04),
+    0 10px 24px -8px rgba(154, 52, 18, 0.11),
+    0 4px 0 -1px rgba(235, 214, 195, 0.65);
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease;
+}
+
+.card-3d:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 4px 8px rgba(26, 20, 18, 0.05),
+    0 16px 32px -10px rgba(255, 107, 0, 0.16),
+    0 5px 0 -1px rgba(235, 214, 195, 0.8);
+}
+
+/* 3D Elevated Saffron Heritage Card */
+.card-3d-saffron {
+  background: linear-gradient(180deg, #FFF7EF 0%, #FFF1E2 100%);
+  border: 1px solid #F3D4B5;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.88),
+    0 3px 6px rgba(154, 52, 18, 0.06),
+    0 12px 26px -10px rgba(255, 107, 0, 0.2),
+    0 4px 0 -1px rgba(242, 204, 168, 0.85);
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
+}
+
+.card-3d-saffron:hover {
+  transform: translateY(-2px);
+}
+
+/* 3D Physical Bhagwa Tactile Button */
+.btn-3d-bhagwa {
+  background: linear-gradient(180deg, #FF7A1A 0%, #FF6B00 45%, #E85D04 100%);
+  color: #FFFFFF;
+  border: 1px solid #EA580C;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.38),
+    0 4px 0 #C2410C,
+    0 8px 18px -4px rgba(255, 107, 0, 0.35);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 140ms ease;
+}
+
+.btn-3d-bhagwa:hover:not(:disabled) {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 5px 0 #C2410C,
+    0 12px 22px -4px rgba(255, 107, 0, 0.42);
+}
+
+.btn-3d-bhagwa:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 2px 0 #C2410C,
+    0 3px 8px -2px rgba(255, 107, 0, 0.28);
+}
+
+/* 3D Physical Charcoal Ink Button */
+.btn-3d-dark {
+  background: linear-gradient(180deg, #2D231E 0%, #1A1412 100%);
+  color: #FFFFFF;
+  border: 1px solid #120D0B;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 4px 0 #090605,
+    0 8px 16px -4px rgba(26, 20, 18, 0.3);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-3d-dark:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 5px 0 #090605,
+    0 10px 20px -4px rgba(26, 20, 18, 0.36);
+}
+
+.btn-3d-dark:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 2px 0 #090605;
+}
+
+/* 3D Physical Alabaster/Cream Button */
+.btn-3d-cream {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF7EE 100%);
+  border: 1px solid #E7D4C0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 3px 0 #DFC6AD,
+    0 5px 12px -4px rgba(154, 52, 18, 0.12);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-3d-cream:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 4px 0 #DFC6AD,
+    0 8px 16px -4px rgba(154, 52, 18, 0.16);
+}
+
+.btn-3d-cream:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 1px 0 #DFC6AD;
+}
+
+/* 3D Glass Modal & Drawer Surface */
+.glass-3d-modal {
+  background: rgba(255, 253, 249, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(241, 224, 206, 0.95);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 28px 64px -12px rgba(26, 20, 18, 0.38),
+    0 0 0 1px rgba(255, 107, 0, 0.12);
+}
+
+/* 3D Metro Rail & Extruded Pins */
+.rail-3d {
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.55),
+    0 2px 4px rgba(26, 20, 18, 0.16);
+}
+
+.pin-3d {
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.55),
+    0 3px 0 rgba(26, 20, 18, 0.18),
+    0 6px 12px rgba(255, 107, 0, 0.2);
+}
+
+/* Arriving Slidebar 3D Frosted Glass */
+.slidebar-glass {
+  background: rgba(20, 12, 8, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(255, 107, 0, 0.65);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.48);
+}
+
+/* Daylight-safe window caption scrim */
+.window-caption-scrim {
+  background: rgba(20, 12, 8, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 12px 28px -8px rgba(0, 0, 0, 0.5);
+}
+
+/* ============================================================================
+   3D OPENING INTRO & LIVING METRO KEYFRAMES (GPU COMPOSITED)
+   ============================================================================ */
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@keyframes train3DArrive {
+  0% {
+    transform: translate3d(-118%, 0, -60px) rotateY(8deg);
+  }
+  76% {
+    transform: translate3d(1.6%, 0, 0px) rotateY(-1deg);
+  }
+  90% {
+    transform: translate3d(-0.4%, 0, 0px) rotateY(0.4deg);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0px) rotateY(0deg);
+  }
+}
+
+@keyframes doorOpenLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes doorOpenRight {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes skylinePanFar {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-18%, 0, 0);
+  }
+}
+
+@keyframes skylinePanMid {
+  0% {
+    transform: translate3d(2%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-34%, 0, 0);
+  }
+}
+
+@keyframes skylinePanFore {
+  0% {
+    transform: translate3d(4%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-48%, 0, 0);
+  }
+}
+
+@keyframes strapSway {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes moteFloat {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-12px) scale(1.2);
+    opacity: 0.92;
+  }
+}
+
+@keyframes tunnelLights {
+  0% {
+    transform: translateX(115%);
+    opacity: 0.15;
+  }
+  45% {
+    opacity: 0.98;
+  }
+  100% {
+    transform: translateX(-125%);
+    opacity: 0.1;
+  }
+}
+
+@keyframes tunnelRingRush {
+  0% {
+    transform: scale(0.58);
+    opacity: 0.08;
+  }
+  55% {
+    opacity: 0.42;
+  }
+  100% {
+    transform: scale(1.48);
+    opacity: 0;
+  }
+}
+
+@keyframes eqBar {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes passShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+@keyframes pullingPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5), 0 8px 24px -6px rgba(0, 0, 0, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(255, 107, 0, 0.25), 0 8px 28px -4px rgba(16, 185, 129, 0.35);
+  }
+}
+
+.animate-train-3d-arrive {
+  animation: train3DArrive 1.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-door-left {
+  animation: doorOpenLeft 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-door-right {
+  animation: doorOpenRight 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-skyline-far {
+  animation: skylinePanFar 4.8s linear forwards;
+}
+
+.animate-skyline-mid {
+  animation: skylinePanMid 4.8s linear forwards;
+}
+
+.animate-skyline-fore {
+  animation: skylinePanFore 4.8s linear forwards;
+}
+
+.animate-strap-sway {
+  transform-origin: top center;
+  animation: strapSway 2.4s ease-in-out infinite;
+}
+
+.animate-tunnel-light {
+  animation: tunnelLights 1.6s linear infinite;
+}
+
+.animate-tunnel-ring {
+  transform-origin: center;
+  animation: tunnelRingRush 1.8s ease-in infinite;
+}
+
+.animate-eq-bar {
+  transform-origin: bottom;
+  animation: eqBar 0.78s ease-in-out infinite;
+}
+
+.animate-mote {
+  animation: moteFloat 3.4s ease-in-out infinite;
+}
+
+.animate-pass-shimmer {
+  animation: passShimmer 2.4s ease-in-out infinite;
+}
+
+.animate-pulling-pulse {
+  animation: pullingPulse 1.4s ease-in-out infinite;
+}
+
+/* High-contrast Audio-First / Visually Impaired Mode */
+.a11y-high-contrast {
+  --peth-canvas: #FFFFFF;
+  --peth-surface: #FFFFFF;
+  --peth-border: #1A1412;
+  --peth-slate: #1A1412;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-train-3d-arrive,
+  .animate-door-left,
+  .animate-door-right,
+  .animate-skyline-far,
+  .animate-skyline-mid,
+  .animate-skyline-fore,
+  .animate-strap-sway,
+  .animate-tunnel-light,
+  .animate-tunnel-ring,
+  .animate-eq-bar,
+  .animate-mote,
+  .animate-pass-shimmer,
+  .animate-pulling-pulse {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Clean custom horizontal scrollbar for bead track */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

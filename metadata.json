@@ -1,0 +1,6 @@
+{
+  "name": "PETH — Pune Metro Transit & Heritage",
+  "description": "Audio-first, hands-free, source-verified Pune Metro transit and heritage tour with Google Search and Maps grounding in English, Hindi, and Marathi.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

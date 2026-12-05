@@ -1,0 +1,254 @@
+{
+  "segments": [
+    {
+      "segment_id": "SEG-L3-01",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-01",
+      "to_station_id": "PMR-L3-02",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 125,
+      "distance_m": 1050,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-02",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-02",
+      "to_station_id": "PMR-L3-03",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 115,
+      "distance_m": 920,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-03",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-03",
+      "to_station_id": "PMR-L3-04",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 110,
+      "distance_m": 780,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-04",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-04",
+      "to_station_id": "PMR-L3-05",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 110,
+      "distance_m": 810,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-05",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-05",
+      "to_station_id": "PMR-L3-06",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 115,
+      "distance_m": 850,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-06",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-06",
+      "to_station_id": "PMR-L3-07",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 125,
+      "distance_m": 1070,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-07",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-07",
+      "to_station_id": "PMR-L3-08",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 115,
+      "distance_m": 860,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-08",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-08",
+      "to_station_id": "PMR-L3-09",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 130,
+      "distance_m": 990,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-09",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-09",
+      "to_station_id": "PMR-L3-10",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 165,
+      "distance_m": 1820,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-10",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-10",
+      "to_station_id": "PMR-L3-11",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 115,
+      "distance_m": 830,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-11",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-11",
+      "to_station_id": "PMR-L3-12",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 105,
+      "distance_m": 620,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-12",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-12",
+      "to_station_id": "PMR-L3-13",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 105,
+      "distance_m": 600,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-13",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-13",
+      "to_station_id": "PMR-L3-14",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 115,
+      "distance_m": 780,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-14",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-14",
+      "to_station_id": "PMR-L3-17",
+      "pass_through_station_ids": ["PMR-L3-15", "PMR-L3-16"],
+      "nominal_duration_sec": 215,
+      "distance_m": 2580,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-15",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-17",
+      "to_station_id": "PMR-L3-18",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 120,
+      "distance_m": 960,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-16",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-18",
+      "to_station_id": "PMR-L3-19",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 125,
+      "distance_m": 950,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-17",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-19",
+      "to_station_id": "PMR-L3-21",
+      "pass_through_station_ids": ["PMR-L3-20"],
+      "nominal_duration_sec": 195,
+      "distance_m": 2380,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L3-18",
+      "line_id": "PMR-L3",
+      "from_station_id": "PMR-L3-21",
+      "to_station_id": "PMR-L3-23",
+      "pass_through_station_ids": ["PMR-L3-22"],
+      "nominal_duration_sec": 185,
+      "distance_m": 1680,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L1-01",
+      "line_id": "PMR-L1",
+      "from_station_id": "PMR-L1-09",
+      "to_station_id": "PMR-L1-10",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 110,
+      "distance_m": 780,
+      "elevated_or_underground": "underground"
+    },
+    {
+      "segment_id": "SEG-L1-02",
+      "line_id": "PMR-L1",
+      "from_station_id": "PMR-L1-10",
+      "to_station_id": "PMR-L1-11",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 115,
+      "distance_m": 720,
+      "elevated_or_underground": "underground"
+    },
+    {
+      "segment_id": "SEG-L1-03",
+      "line_id": "PMR-L1",
+      "from_station_id": "PMR-L1-11",
+      "to_station_id": "PMR-L1-12",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 120,
+      "distance_m": 940,
+      "elevated_or_underground": "underground"
+    },
+    {
+      "segment_id": "SEG-L1-04",
+      "line_id": "PMR-L1",
+      "from_station_id": "PMR-L1-12",
+      "to_station_id": "PMR-L1-14",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 150,
+      "distance_m": 1560,
+      "elevated_or_underground": "underground"
+    },
+    {
+      "segment_id": "SEG-L2-01",
+      "line_id": "PMR-L2",
+      "from_station_id": "PMR-L2-06",
+      "to_station_id": "PMR-L2-08",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 130,
+      "distance_m": 1480,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L2-02",
+      "line_id": "PMR-L2",
+      "from_station_id": "PMR-L2-08",
+      "to_station_id": "PMR-L2-09",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 100,
+      "distance_m": 620,
+      "elevated_or_underground": "elevated"
+    },
+    {
+      "segment_id": "SEG-L2-03",
+      "line_id": "PMR-L2",
+      "from_station_id": "PMR-L2-09",
+      "to_station_id": "PMR-L2-11",
+      "pass_through_station_ids": [],
+      "nominal_duration_sec": 160,
+      "distance_m": 2080,
+      "elevated_or_underground": "elevated"
+    }
+  ]
+}

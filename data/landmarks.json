@@ -1,0 +1,164 @@
+{
+  "landmarks": [
+    {
+      "id": "shaniwar-wada",
+      "era": "1732 CE",
+      "layer": "Foreground Skyline",
+      "nearest_station": "Kasba Peth / District Court",
+      "name": {
+        "en": "Shaniwar Wada (Dilli Darwaza)",
+        "hi": "शनिवार वाड़ा (दिल्ली दरवाज़ा)",
+        "mr": "शनिवार वाडा (दिल्ली दरवाजा)"
+      },
+      "summary": {
+        "en": "Built in 1732 by Peshwa Bajirao I as the fortified seat of the Maratha Empire, Shaniwar Wada's monumental Dilli Darwaza faces north toward Delhi and still guards the heart of Pune's historic Peths.",
+        "hi": "1732 में पेशवा बाजीराव प्रथम द्वारा मराठा साम्राज्य की राजधानी के रूप में निर्मित शनिवार वाड़ा का भव्य दिल्ली दरवाज़ा आज भी पुणे की ऐतिहासिक पेठों के केंद्र में खड़ा है।",
+        "mr": "१७३२ मध्ये पेशवे बाजीराव प्रथम यांनी बांधलेला शनिवार वाडा मराठा साम्राज्याचे प्रमुख केंद्र होते. याचा भव्य दिल्ली दरवाजा आजही पुण्याच्या ऐतिहासिक पेठांचे प्रतीक आहे."
+      },
+      "then_vs_now": {
+        "then": "A seven-storey teak-and-stone Peshwa palace complex hosting diplomatic courts and the famous Hazari Karanje thousand-jet lotus fountain.",
+        "now": "An ASI-protected monument and public garden minutes from District Court & Kasba Peth metro stations, illuminating Pune's evening heritage walks.",
+        "then_localized": {
+          "en": "A seven-storey teak-and-stone Peshwa palace complex hosting diplomatic courts and the famous Hazari Karanje thousand-jet lotus fountain.",
+          "hi": "सात मंजिला सागौन और पत्थर का पेशवा महल, जहाँ दरबार और प्रसिद्ध हज़ारी कारंजे कमल फव्वारा स्थित था।",
+          "mr": "सात मजली सागवानी व दगडी पेशवे वाडा, जिथे राजदरबार आणि प्रसिद्ध हजारी कारंजे कमळ फवारा होता."
+        },
+        "now_localized": {
+          "en": "An ASI-protected monument and public garden minutes from District Court & Kasba Peth metro stations, illuminating Pune's evening heritage walks.",
+          "hi": "जिला न्यायालय और कसबा पेठ मेट्रो स्टेशनों से कुछ ही मिनट दूर, एएसआई संरक्षित ऐतिहासिक स्मारक और उद्यान।",
+          "mr": "जिल्हा न्यायालय आणि कसबा पेठ मेट्रो स्थानकांपासून काही मिनिटांवर असलेले संरक्षित ऐतिहासिक स्मारक व उद्यान."
+        }
+      },
+      "source_title": "Archaeological Survey of India — Shaniwar Wada",
+      "source_url": "https://en.wikipedia.org/wiki/Shaniwar_Wada"
+    },
+    {
+      "id": "dagdusheth-ganpati",
+      "era": "1893 CE",
+      "layer": "Foreground Skyline",
+      "nearest_station": "Mandai / Kasba Peth",
+      "name": {
+        "en": "Shreemant Dagdusheth Halwai Ganpati",
+        "hi": "श्रीमंत दगडूशेठ हलवाई गणपति मंदिर",
+        "mr": "श्रीमंत दगडूशेठ हलवाई गणपती मंदिर"
+      },
+      "summary": {
+        "en": "Established in 1893 by sweetmaker Dagdusheth Halwai and championed by Lokmanya Bal Gangadhar Tilak, this iconic temple helped transform Ganeshotsav into Maharashtra's uniting public festival.",
+        "hi": "1893 में दगडूशेठ हलवाई द्वारा स्थापित और लोकमान्य तिलक के सहयोग से प्रसिद्ध हुए इस मंदिर ने सार्वजनिक गणेशोत्सव को जन-आंदोलन का रूप दिया।",
+        "mr": "१८९३ मध्ये दगडूशेठ हलवाई यांनी स्थापन केलेले आणि लोकमान्य टिळकांच्या प्रेरणेने लोकचळवळ बनलेले हे मंदिर पुण्याच्या सांस्कृतिक ओळखीचे केंद्र आहे."
+      },
+      "then_vs_now": {
+        "then": "A neighbourhood shrine in Budhwar Peth where Tilak inspired community Ganesh festivals to foster unity during colonial rule.",
+        "now": "One of India's most revered Ganpati temples and philanthropic trusts, easily reachable via Pune Metro's underground Purple Line at Mandai.",
+        "then_localized": {
+          "en": "A neighbourhood shrine in Budhwar Peth where Tilak inspired community Ganesh festivals to foster unity during colonial rule.",
+          "hi": "बुधवार पेठ का एक स्थानीय मंदिर जहाँ लोकमान्य तिलक ने जन-एकता के लिए सार्वजनिक गणेशोत्सव को प्रेरणा दी।",
+          "mr": "बुधवार पेठेतील स्थानिक मंदिर जिथे लोकमान्य टिळकांनी सामाजिक एकतेसाठी सार्वजनिक गणेशोत्सवाची प्रेरणा दिली."
+        },
+        "now_localized": {
+          "en": "One of India's most revered Ganpati temples and philanthropic trusts, easily reachable via Pune Metro's underground Purple Line at Mandai.",
+          "hi": "भारत के सबसे प्रसिद्ध गणपति मंदिरों में से एक, जहाँ पर्पल लाइन के मंडई भूमिगत स्टेशन से आसानी से पहुँचा जा सकता है।",
+          "mr": "भारतातील अत्यंत पूजनीय गणपती मंदिर, जिथे पर्पल लाईनच्या मंडई भूमिगत स्थानकातून सहज पोहोचता येते."
+        }
+      },
+      "source_title": "Shreemant Dagdusheth Halwai Sarvajanik Ganpati Trust",
+      "source_url": "https://www.dagdushethganpati.com/"
+    },
+    {
+      "id": "sppu-main-building",
+      "era": "1864 CE",
+      "layer": "Midground Skyline",
+      "nearest_station": "Savitribai Phule Pune University (Pink Line)",
+      "name": {
+        "en": "SPPU Main Building & Clock Tower",
+        "hi": "सावित्रीबाई फुले पुणे विश्वविद्यालय मुख्य भवन",
+        "mr": "सावित्रीबाई फुले पुणे विद्यापीठ मुख्य इमारत"
+      },
+      "summary": {
+        "en": "Designed by James Trubshawe in Italian Gothic style in 1864 as the monsoon residence of the Governor of Bombay, this basalt sandstone marvel became the centrepiece of Pune University in 1949.",
+        "hi": "1864 में जेम्स ट्रबशॉ द्वारा इटैलियन गोथिक शैली में बंबई के गवर्नर के मानसून निवास के रूप में निर्मित यह इमारत 1949 में पुणे विश्वविद्यालय का मुख्य भवन बनी।",
+        "mr": "१८६४ मध्ये जेम्स ट्रबशॉ यांनी इटालियन गॉथिक शैलीत बांधलेली ही ऐतिहासिक इमारत पूर्वी गव्हर्नरचे पावसाळी निवासस्थान होते; १९४९ पासून ती पुणे विद्यापीठाचे वैभव आहे."
+      },
+      "then_vs_now": {
+        "then": "Ganeshkhind Government House surrounded by botanical gardens, hosting colonial monsoon assemblies across 411 lush acres.",
+        "now": "Heart of Savitribai Phule Pune University ('Oxford of the East'), now directly served by the Pink Line double-decker metro station.",
+        "then_localized": {
+          "en": "Ganeshkhind Government House surrounded by botanical gardens, hosting colonial monsoon assemblies across 411 lush acres.",
+          "hi": "411 एकड़ के हरे-भरे उद्यानों से घिरा गणेशखिंड गवर्नमेंट हाउस, जो मानसून सत्रों का केंद्र था।",
+          "mr": "४११ एकर हिरव्यागार उद्यानांनी वेढलेले गणेशखिंड गव्हर्नमेंट हाऊस, जे पावसाळी अधिवेशनांचे केंद्र होते."
+        },
+        "now_localized": {
+          "en": "Heart of Savitribai Phule Pune University ('Oxford of the East'), now directly served by the Pink Line double-decker metro station.",
+          "hi": "सावित्रीबाई फुले पुणे विश्वविद्यालय ('पूर्व का ऑक्सफ़ोर्ड') का हृदय, जो अब सीधे पिंक लाइन मेट्रो स्टेशन से जुड़ा है।",
+          "mr": "सावित्रीबाई फुले पुणे विद्यापीठाचे ('पूर्वेकडील ऑक्सफर्ड') केंद्र, आता थेट पिंक लाईन मेट्रो स्थानकाशी जोडलेले."
+        }
+      },
+      "source_title": "Savitribai Phule Pune University — Campus Heritage",
+      "source_url": "http://www.unipune.ac.in/"
+    },
+    {
+      "id": "aga-khan-palace",
+      "era": "1892 CE",
+      "layer": "Midground Skyline",
+      "nearest_station": "Ramwadi / Kalyani Nagar (Aqua Line)",
+      "name": {
+        "en": "Aga Khan Palace",
+        "hi": "आगा खान पैलेस",
+        "mr": "आगा खान पॅलेस"
+      },
+      "summary": {
+        "en": "Built in 1892 by Sultan Muhammed Shah Aga Khan III to provide famine-relief employment to 1,000 villagers, the palace later became a landmark of India's freedom struggle during Mahatma Gandhi's 1942–44 internment.",
+        "hi": "1892 में अकाल राहत के लिए निर्मित आगा खान पैलेस 1942 के भारत छोड़ो आंदोलन के दौरान महात्मा गांधी और कस्तूरबा गांधी के कारावास स्थल के रूप में इतिहास में अमर है।",
+        "mr": "१८९२ मध्ये दुष्काळग्रस्तांना रोजगार देण्यासाठी बांधलेला आगा खान पॅलेस १९४२ च्या चले जाव चळवळीत महात्मा गांधी व कस्तुरबा गांधींच्या वास्तव्यामुळे ऐतिहासिक स्मारक ठरला."
+      },
+      "then_vs_now": {
+        "then": "A charitable architectural project with Italian arches and sweeping verandas that later witnessed pivotal Quit India Movement history.",
+        "now": "National memorial and Gandhi National Memorial Society museum set in tranquil gardens near the Aqua Line's eastern corridor.",
+        "then_localized": {
+          "en": "A charitable architectural project with Italian arches and sweeping verandas that later witnessed pivotal Quit India Movement history.",
+          "hi": "इटैलियन मेहराबों वाला एक परोपकारी महल, जो बाद में भारत छोड़ो आंदोलन के निर्णायक इतिहास का साक्षी बना।",
+          "mr": "इटालियन कमानी असलेली लोकोपयोगी वास्तू, जी पुढे चले जाव चळवळीच्या निर्णायक इतिहासाची साक्षीदार ठरली."
+        },
+        "now_localized": {
+          "en": "National memorial and Gandhi National Memorial Society museum set in tranquil gardens near the Aqua Line's eastern corridor.",
+          "hi": "एक्वा लाइन के पूर्वी कॉरिडोर के पास शांत उद्यानों में स्थित राष्ट्रीय स्मारक और गांधी संग्रहालय।",
+          "mr": "अ‍ॅक्वा लाईनच्या पूर्व मार्गिकेजवळ शांत उद्यानात वसलेले राष्ट्रीय स्मारक व गांधी संग्रहालय."
+        }
+      },
+      "source_title": "Gandhi National Memorial Society — Aga Khan Palace",
+      "source_url": "https://en.wikipedia.org/wiki/Aga_Khan_Palace"
+    },
+    {
+      "id": "sinhagad-fort",
+      "era": "1670 CE",
+      "layer": "Far Sahyadri Ridge",
+      "nearest_station": "Vanaz / Proposed Orange Line",
+      "name": {
+        "en": "Sinhagad Fort (Kondhana)",
+        "hi": "सिंहगढ़ किला (कोंढाणा)",
+        "mr": "सिंहगड किल्ला (कोंढाणा)"
+      },
+      "summary": {
+        "en": "Crowning the Bhuleshwar range of the Sahyadris 1,312 m above sea level, ancient Kondhana Fort was renamed Sinhagad in 1670 after Subhedar Tanaji Malusare's legendary night assault for Chhatrapati Shivaji Maharaj.",
+        "hi": "सह्याद्री की 1,312 मीटर ऊँची चोटी पर स्थित प्राचीन कोंढाणा किले का नाम 1670 में सूबेदार तानाजी मालुसरे के अद्वितीय शौर्य के बाद सिंहगढ़ पड़ा।",
+        "mr": "सह्याद्रीच्या १,३१२ मीटर उंच शिखरावर वसलेला प्राचीन कोंढाणा किल्ला १६७० मधील सुभेदार तानाजी मालुसरे यांच्या पराक्रमानंतर 'सिंहगड' म्हणून अमर झाला."
+      },
+      "then_vs_now": {
+        "then": "A strategic natural hill fortress guarding Pune's southern approaches across two millennia of Deccan dynasties and Maratha Swarajya.",
+        "now": "Pune's beloved Sahyadri skyline sentinel and weekend trek destination, famous for misty ramparts, Tanaji Samadhi, and pithla-bhakri.",
+        "then_localized": {
+          "en": "A strategic natural hill fortress guarding Pune's southern approaches across two millennia of Deccan dynasties and Maratha Swarajya.",
+          "hi": "पुणे के दक्षिणी मार्गों की रक्षा करने वाला एक रणनीतिक पहाड़ी किला और मराठा स्वराज्य का गौरव।",
+          "mr": "पुण्याच्या दक्षिण मार्गांचे रक्षण करणारा अभेद्य डोंगरी किल्ला आणि मराठा स्वराज्याचा मानबिंदू."
+        },
+        "now_localized": {
+          "en": "Pune's beloved Sahyadri skyline sentinel and weekend trek destination, famous for misty ramparts, Tanaji Samadhi, and pithla-bhakri.",
+          "hi": "पुणे के सह्याद्री क्षितिज का पहरेदार और लोकप्रिय ट्रेकिंग स्थल, जो तानाजी समाधि और पिठला-भाकरी के लिए प्रसिद्ध है।",
+          "mr": "पुण्याच्या सह्याद्री क्षितिजावरील पहारेकरी आणि लोकप्रिय गिर्यारोहण स्थळ, तानाजी समाधी व पिठलं-भाकरीसाठी प्रसिद्ध."
+        }
+      },
+      "source_title": "Maharashtra Tourism — Sinhagad Fort",
+      "source_url": "https://en.wikipedia.org/wiki/Sinhagad"
+    }
+  ]
+}
